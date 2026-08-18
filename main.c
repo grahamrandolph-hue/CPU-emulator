@@ -56,7 +56,7 @@ void doInstruction(struct CPU *cpu) {
 			break;
 		case 0x06: // jump if zero [register] [target address]
 			if (cpu->registers[instructions[cpu->pc + 1]] == 0) {
-				cpu->pc = instructions[cpu->pc];
+				cpu->pc = instructions[cpu->pc + 2];
 			} else {
 				cpu->pc += 3;
 			}
